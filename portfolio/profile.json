@@ -1,0 +1,43 @@
+{
+  "name": "Mudit Agrawal",
+  "headline": "IIIT Bhopal ’29 | B.Tech IT | 2 ⭐ @CodeChef | C++ & DSA | Competitive Programming | Problem Solver",
+  "location": "Bhopal, Madhya Pradesh, India",
+  "email": "muditagrawal06@gmail.com",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/mudit-agrawal-906736384",
+    "instagram": "",
+    "topmate": "",
+    "github": ""
+  },
+  "about": "I’m a first-year B.Tech IT student at IIIT Bhopal (Batch of ‘29), passionate about building a strong foundation in programming and problem solving. Currently learning C++ and exploring Data Structures & Algorithms (DSA) while practicing regularly on CodeChef(2⭐) and LeetCode(150+ solved). I enjoy solving challenges, improving my logic, and growing step-by-step in the field of competitive programming. My goal is to strengthen my coding fundamentals and prepare for future opportunities in software development. Always open to connect, learn, and collaborate with like-minded learners and tech enthusiasts.",
+  "skills": [
+    "Competitive Programming",
+    "DSA",
+    "C++"
+  ],
+  "experience": [],
+  "projects": [],
+  "education": [
+    {
+      "institution": "Indian Institute of Information Technology Bhopal",
+      "degree": "Btech , Information Technology",
+      "dates": "August 2025 - August 2029"
+    },
+    {
+      "institution": "Sharda Vidhya Mandir Bhopal",
+      "degree": "",
+      "dates": "April 2024 - March 2025"
+    },
+    {
+      "institution": "Campion School Bhopal",
+      "degree": "",
+      "dates": "April 2011 - April 2023"
+    }
+  ],
+  "certifications": [
+    "Certificate of Participation - IDEATHON",
+    "Certificate of Participation - Inter IIIT Hackathon Udbhav",
+    "Second rank - First line of code (FLOC)",
+    "Certificate of Participation – HackXios 2k25"
+  ]
+}
